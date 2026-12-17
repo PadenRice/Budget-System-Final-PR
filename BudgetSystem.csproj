@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />
+		<PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.11" />
+		<None Update="budget.db" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="LoginForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+
+		<Compile Update="LoginForm.Designer.cs">
+			<DependentUpon>LoginForm.cs</DependentUpon>
+		</Compile>
+
+		<Compile Update="DashboardForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+
+		<Compile Update="DashboardForm.Designer.cs">
+			<DependentUpon>DashboardForm.cs</DependentUpon>
+		</Compile>
+
+		<Compile Update="TransactionForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+
+		<Compile Update="TransactionForm.Designer.cs">
+			<DependentUpon>TransactionForm.cs</DependentUpon>
+		</Compile>
+
+		<Compile Update="BudgetForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+
+		<Compile Update="BudgetForm.Designer.cs">
+			<DependentUpon>BudgetForm.cs</DependentUpon>
+		</Compile>
+	</ItemGroup>
+
+</Project>
